@@ -1,0 +1,20 @@
+[
+  {
+    "referral_id": "REF001",
+    "resident_name": "Sarah Jenkins",
+    "program_type": "Housing Assistance",
+    "referral_source": "Community Health Center",
+    "priority": "High",
+    "notes": "Single parent seeking immediate housing support and utility aid.",
+    "created_at": "2026-08-20T10:00:00"
+  },
+  {
+    "referral_id": "REF002",
+    "resident_name": "Robert Miller",
+    "program_type": "Food & Nutrition Support",
+    "referral_source": "Senior Resource Center",
+    "priority": "Medium",
+    "notes": "Elderly resident requesting supplemental food vouchers.",
+    "created_at": "2026-08-21T14:30:00"
+  }
+]
